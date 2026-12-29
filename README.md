@@ -1,5 +1,7 @@
 # Mancala
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Mancala/)**
+
 A Mancala board game built in Unity. Pick a pit on your side, sow its stones around the board, capture stones by landing in an empty pit on your side, and earn an extra turn by landing in your store — the player with the most stones in their store at the end wins.
 
 ## Features
