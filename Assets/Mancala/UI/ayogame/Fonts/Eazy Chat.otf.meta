@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 165e00c618963ef4cbde96a94b59a7c4
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Eazy Chat
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 72daa8db43497fe449375dde926eeb19, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
